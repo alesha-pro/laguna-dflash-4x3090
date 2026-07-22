@@ -1,0 +1,18 @@
+2026-07-22T04:23:00+00:00
+Linux llm-server 5.15.0-185-generic #195-Ubuntu SMP Fri Jun 19 17:11:50 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+vllm 0.25.0
+python Python 3.12.13
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+0, NVIDIA GeForce RTX 3090, GPU-87547215-f876-fd2b-9970-f899e1cb5dd5, 610.43.02, 220.00 W, 24576 MiB
+1, NVIDIA GeForce RTX 3090, GPU-88c36ce2-6837-ea9e-d89a-d58def400bba, 610.43.02, 220.00 W, 24576 MiB
+2, NVIDIA GeForce RTX 3090, GPU-380969c1-e71b-2045-c193-fd5a8e398a19, 610.43.02, 220.00 W, 24576 MiB
+3, NVIDIA GeForce RTX 3090, GPU-f3f23280-5984-c476-1839-3c58cc305a02, 610.43.02, 220.00 W, 24576 MiB
+target_bytes 71922416050
+draft_bytes 2240481340
+0850e39b5c079a9f1a9bafed729a4545b088a91876541d010d871f6d6d8bf909  /mnt/nvme2/models/Laguna-S-2.1-DFlash-INT4/model.safetensors
+target_revision 72e6387d8a2ba9096984edb6771a710d82482944
+draft_revision 5e07c246915c86dc6920fead03d019989224f2ba

@@ -1,0 +1,56 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] The tokenizer you are loading from '/mnt/nvme2/models/Laguna-S-2.1-INT4' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:01<00:05,  1.90s/it] 50%|█████     | 2/4 [00:03<00:03,  1.80s/it] 75%|███████▌  | 3/4 [00:05<00:01,  1.74s/it]100%|██████████| 4/4 [00:07<00:00,  1.78s/it]100%|██████████| 4/4 [00:07<00:00,  1.78s/it]
+{"label": "short-512x256-c1", "exit_code": 0, "elapsed_s": 46.24, "prefix_hit_rate": 0.02947950253339475, "draft_acceptance_rate": 0.09473270440251573, "accepted_tokens_per_round": 1.4209905660377358, "tokens_per_round_with_bonus": 2.4209905660377355, "server_prefill_tok_s": 1743.9932678743464}
+{"label": "short-512x256-c2", "exit_code": 0, "elapsed_s": 37.89, "prefix_hit_rate": 0.029864675688287448, "draft_acceptance_rate": 0.11477572559366754, "accepted_tokens_per_round": 1.7216358839050132, "tokens_per_round_with_bonus": 2.721635883905013, "server_prefill_tok_s": 1325.4965022927433}
+{"label": "short-512x256-c4", "exit_code": 0, "elapsed_s": 45.02, "prefix_hit_rate": 0.029340974212034385, "draft_acceptance_rate": 0.10833333333333334, "accepted_tokens_per_round": 1.625, "tokens_per_round_with_bonus": 2.625, "server_prefill_tok_s": 1143.4854388920353}
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/urllib/request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.10/http/client.py", line 1312, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1358, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1307, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1067, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.10/http/client.py", line 1005, in send
+    self.connect()
+  File "/usr/lib/python3.10/http/client.py", line 971, in connect
+    self.sock = self._create_connection(
+  File "/usr/lib/python3.10/socket.py", line 845, in create_connection
+    raise err
+  File "/usr/lib/python3.10/socket.py", line 833, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/run_bench_phase.py", line 222, in <module>
+    main()
+  File "/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/run_bench_phase.py", line 185, in main
+    bench(f"short-512x256-c{concurrency}", 512, 256, concurrency, prompts,
+  File "/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/run_bench_phase.py", line 140, in bench
+    after = scrape(args.base_url)
+  File "/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/run_bench_phase.py", line 41, in scrape
+    text = read_url(f"{base_url}/metrics").decode()
+  File "/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/run_bench_phase.py", line 36, in read_url
+    with urllib.request.urlopen(url, timeout=timeout) as response:
+  File "/usr/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/usr/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.10/urllib/request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/usr/lib/python3.10/urllib/request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 111] Connection refused>

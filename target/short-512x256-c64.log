@@ -1,0 +1,53 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] The tokenizer you are loading from '/mnt/nvme2/models/Laguna-S-2.1-INT4' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function BenchmarkServingSubcommand.cmd at 0x7fa1e4669580>, trust_remote_code=False, seed=220006, num_prompts=256, dataset_name='random', no_stream=False, dataset_path=None, no_oversample=False, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=False, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=512, random_output_len=256, random_range_ratio='0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-chat', base_url='http://127.0.0.1:8001', host='127.0.0.1', port=8000, endpoint='/v1/chat/completions', header=None, max_concurrency=64, model='laguna', input_len=None, output_len=None, tokenizer='/mnt/nvme2/models/Laguna-S-2.1-INT4', tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=False, append_result=False, metadata=None, result_dir='/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/target', result_filename='short-512x256-c64.json', ignore_eos=True, self_timed=None, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90,99', goodput=None, request_id_prefix='bench-06136b7e-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body=None, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False)
+INFO 07-22 03:51:55 [utils.py:90] Sampling input_len from [511, 511] and output_len from [256, 256]
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 64
+  0%|          | 0/256 [00:00<?, ?it/s]  0%|          | 1/256 [00:32<2:16:45, 32.18s/it]  1%|          | 2/256 [00:32<56:23, 13.32s/it]    2%|▏         | 5/256 [00:32<16:10,  3.87s/it]  5%|▌         | 13/256 [00:33<04:31,  1.12s/it]  7%|▋         | 17/256 [00:34<03:17,  1.21it/s]  8%|▊         | 21/256 [00:35<02:30,  1.56it/s] 10%|▉         | 25/256 [00:36<01:59,  1.93it/s] 11%|█▏        | 29/256 [00:37<01:39,  2.28it/s] 13%|█▎        | 33/256 [00:38<01:25,  2.61it/s] 14%|█▍        | 37/256 [00:39<01:15,  2.89it/s] 16%|█▌        | 40/256 [00:40<01:14,  2.88it/s] 17%|█▋        | 44/256 [00:41<01:07,  3.13it/s] 19%|█▉        | 48/256 [00:42<01:02,  3.31it/s] 20%|██        | 52/256 [00:44<00:58,  3.46it/s] 22%|██▏       | 56/256 [00:45<00:56,  3.56it/s] 23%|██▎       | 60/256 [00:46<00:53,  3.64it/s] 25%|██▍       | 63/256 [00:47<00:56,  3.41it/s] 25%|██▌       | 65/256 [01:04<06:02,  1.90s/it] 26%|██▌       | 66/256 [01:04<05:20,  1.69s/it] 27%|██▋       | 69/256 [01:05<03:36,  1.16s/it] 30%|██▉       | 76/256 [01:06<01:50,  1.64it/s] 31%|███▏      | 80/256 [01:06<01:26,  2.04it/s] 33%|███▎      | 84/256 [01:07<01:12,  2.38it/s] 34%|███▍      | 88/256 [01:08<01:02,  2.68it/s] 36%|███▌      | 92/256 [01:10<00:55,  2.94it/s] 37%|███▋      | 95/256 [01:11<00:55,  2.92it/s] 39%|███▊      | 99/256 [01:12<00:49,  3.15it/s] 40%|████      | 103/256 [01:13<00:45,  3.38it/s] 42%|████▏     | 107/256 [01:14<00:42,  3.51it/s] 43%|████▎     | 111/256 [01:15<00:40,  3.62it/s] 45%|████▍     | 115/256 [01:16<00:38,  3.69it/s] 46%|████▋     | 119/256 [01:17<00:36,  3.73it/s] 48%|████▊     | 122/256 [01:18<00:38,  3.47it/s] 49%|████▉     | 126/256 [01:19<00:36,  3.58it/s] 50%|█████     | 129/256 [01:36<03:36,  1.70s/it] 51%|█████     | 130/256 [01:37<03:13,  1.53s/it] 52%|█████▏    | 133/256 [01:37<02:13,  1.08s/it] 55%|█████▍    | 140/256 [01:38<01:08,  1.68it/s] 56%|█████▌    | 143/256 [01:39<00:58,  1.93it/s] 57%|█████▋    | 147/256 [01:40<00:47,  2.28it/s] 59%|█████▉    | 151/256 [01:41<00:39,  2.69it/s] 61%|██████    | 155/256 [01:42<00:34,  2.96it/s] 62%|██████▏   | 159/256 [01:43<00:30,  3.17it/s] 63%|██████▎   | 162/256 [01:44<00:30,  3.09it/s] 65%|██████▌   | 167/256 [01:45<00:24,  3.56it/s] 67%|██████▋   | 171/256 [01:46<00:22,  3.74it/s] 68%|██████▊   | 174/256 [01:47<00:23,  3.49it/s] 70%|██████▉   | 178/256 [01:48<00:21,  3.58it/s] 71%|███████   | 182/256 [01:49<00:20,  3.66it/s] 73%|███████▎  | 186/256 [01:50<00:18,  3.71it/s] 74%|███████▍  | 189/256 [01:51<00:19,  3.45it/s] 75%|███████▌  | 193/256 [02:09<01:42,  1.63s/it] 76%|███████▌  | 194/256 [02:09<01:31,  1.48s/it] 78%|███████▊  | 200/256 [02:09<00:44,  1.26it/s] 81%|████████  | 207/256 [02:09<00:22,  2.20it/s] 84%|████████▎ | 214/256 [02:09<00:11,  3.50it/s] 88%|████████▊ | 226/256 [02:10<00:04,  6.54it/s] 93%|█████████▎| 237/256 [02:10<00:01, 10.15it/s] 98%|█████████▊| 252/256 [02:10<00:00, 16.83it/s]100%|██████████| 256/256 [02:10<00:00,  1.96it/s]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     256       
+Failed requests:                         0         
+Maximum request concurrency:             64        
+Benchmark duration (s):                  130.31    
+Total input tokens:                      140683    
+Total generated tokens:                  65536     
+Request throughput (req/s):              1.96      
+Output token throughput (tok/s):         502.93    
+Peak output token throughput (tok/s):    1088.00   
+Peak concurrent requests:                76.00     
+Total token throughput (tok/s):          1582.56   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          4656.66   
+Median TTFT (ms):                        3140.12   
+P50 TTFT (ms):                           3140.12   
+P90 TTFT (ms):                           10778.82  
+P99 TTFT (ms):                           17050.86  
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          109.15    
+Median TPOT (ms):                        113.98    
+P50 TPOT (ms):                           113.98    
+P90 TPOT (ms):                           118.38    
+P99 TPOT (ms):                           124.79    
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           109.15    
+Median ITL (ms):                         62.27     
+P50 ITL (ms):                            62.27     
+P90 ITL (ms):                            64.52     
+P99 ITL (ms):                            1048.67   
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          32489.71  
+Median E2EL (ms):                        32280.96  
+P50 E2EL (ms):                           32280.96  
+P90 E2EL (ms):                           39813.14  
+P99 E2EL (ms):                           46083.49  
+==================================================

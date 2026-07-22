@@ -1,0 +1,53 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'full_attention', 'sliding_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'full_attention', 'sliding_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'full_attention', 'sliding_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'full_attention', 'sliding_attention'}
+[transformers] The tokenizer you are loading from '/mnt/nvme2/models/Laguna-S-2.1-INT4' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function BenchmarkServingSubcommand.cmd at 0x7f1869819580>, trust_remote_code=False, seed=220020, num_prompts=4, dataset_name='random', no_stream=False, dataset_path=None, no_oversample=False, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=False, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=512, random_output_len=1024, random_range_ratio='0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-chat', base_url='http://127.0.0.1:8001', host='127.0.0.1', port=8000, endpoint='/v1/chat/completions', header=None, max_concurrency=1, model='laguna', input_len=None, output_len=None, tokenizer='/mnt/nvme2/models/Laguna-S-2.1-INT4', tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=False, append_result=False, metadata=None, result_dir='/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/target', result_filename='generation-512x1024-c1.json', ignore_eos=True, self_timed=None, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90,99', goodput=None, request_id_prefix='bench-42989805-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body=None, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False)
+INFO 07-22 04:15:30 [utils.py:90] Sampling input_len from [511, 511] and output_len from [1024, 1024]
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 1
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:10<00:32, 10.71s/it] 50%|█████     | 2/4 [00:21<00:21, 10.72s/it] 75%|███████▌  | 3/4 [00:32<00:10, 10.73s/it]100%|██████████| 4/4 [00:42<00:00, 10.71s/it]100%|██████████| 4/4 [00:42<00:00, 10.72s/it]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     4         
+Failed requests:                         0         
+Maximum request concurrency:             1         
+Benchmark duration (s):                  42.87     
+Total input tokens:                      2131      
+Total generated tokens:                  4096      
+Request throughput (req/s):              0.09      
+Output token throughput (tok/s):         95.54     
+Peak output token throughput (tok/s):    99.00     
+Peak concurrent requests:                2.00      
+Total token throughput (tok/s):          145.25    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          308.58    
+Median TTFT (ms):                        317.26    
+P50 TTFT (ms):                           317.26    
+P90 TTFT (ms):                           320.87    
+P99 TTFT (ms):                           321.22    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          10.17     
+Median TPOT (ms):                        10.18     
+P50 TPOT (ms):                           10.18     
+P90 TPOT (ms):                           10.18     
+P99 TPOT (ms):                           10.18     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           10.17     
+Median ITL (ms):                         10.17     
+P50 ITL (ms):                            10.17     
+P90 ITL (ms):                            10.27     
+P99 ITL (ms):                            10.40     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          10717.53  
+Median E2EL (ms):                        10720.87  
+P50 E2EL (ms):                           10720.87  
+P90 E2EL (ms):                           10735.26  
+P99 E2EL (ms):                           10738.46  
+==================================================

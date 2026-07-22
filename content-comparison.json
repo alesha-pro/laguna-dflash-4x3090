@@ -1,0 +1,162 @@
+{
+  "single_decode": [
+    {
+      "workload": "code",
+      "phase": "dflash-k7",
+      "speedup": 1.5334643563274661,
+      "baseline": 99.03025782456129,
+      "candidate": 151.8593705718839
+    },
+    {
+      "workload": "code",
+      "phase": "dflash-k15",
+      "speedup": 1.1223604785228265,
+      "baseline": 99.03025782456129,
+      "candidate": 111.1476475602135
+    },
+    {
+      "workload": "systems",
+      "phase": "dflash-k7",
+      "speedup": 1.0487189209216623,
+      "baseline": 98.92606250994865,
+      "candidate": 103.74563352646226
+    },
+    {
+      "workload": "systems",
+      "phase": "dflash-k15",
+      "speedup": 0.7952637445820417,
+      "baseline": 98.92606250994865,
+      "candidate": 78.6723109084189
+    }
+  ],
+  "concurrent_output": [
+    {
+      "workload": "code",
+      "concurrency": 1,
+      "phase": "dflash-k7",
+      "speedup": 1.4679721127681493,
+      "baseline": 96.43420792876954,
+      "candidate": 141.56272795631884
+    },
+    {
+      "workload": "code",
+      "concurrency": 1,
+      "phase": "dflash-k15",
+      "speedup": 1.0320042908817486,
+      "baseline": 96.43420792876954,
+      "candidate": 99.52051637027292
+    },
+    {
+      "workload": "code",
+      "concurrency": 4,
+      "phase": "dflash-k7",
+      "speedup": 0.8699989191039295,
+      "baseline": 235.70266527107725,
+      "candidate": 205.0610640157525
+    },
+    {
+      "workload": "code",
+      "concurrency": 4,
+      "phase": "dflash-k15",
+      "speedup": 0.7806864640188739,
+      "baseline": 235.70266527107725,
+      "candidate": 184.00988031030153
+    },
+    {
+      "workload": "code",
+      "concurrency": 8,
+      "phase": "dflash-k7",
+      "speedup": 1.0408880184551634,
+      "baseline": 340.4498696708573,
+      "candidate": 354.3701902250173
+    },
+    {
+      "workload": "code",
+      "concurrency": 8,
+      "phase": "dflash-k15",
+      "speedup": 0.7465732348896621,
+      "baseline": 340.4498696708573,
+      "candidate": 254.1707605179358
+    },
+    {
+      "workload": "code",
+      "concurrency": 16,
+      "phase": "dflash-k7",
+      "speedup": 0.9830205187046982,
+      "baseline": 482.5018158515655,
+      "candidate": 474.3091852943647
+    },
+    {
+      "workload": "code",
+      "concurrency": 16,
+      "phase": "dflash-k15",
+      "speedup": 0.6113581668021322,
+      "baseline": 482.5018158515655,
+      "candidate": 294.98142561771306
+    },
+    {
+      "workload": "systems",
+      "concurrency": 1,
+      "phase": "dflash-k7",
+      "speedup": 0.7778215665356938,
+      "baseline": 96.6120228285868,
+      "candidate": 75.1469149427136
+    },
+    {
+      "workload": "systems",
+      "concurrency": 1,
+      "phase": "dflash-k15",
+      "speedup": 0.6393013721256405,
+      "baseline": 96.6120228285868,
+      "candidate": 61.76419875814925
+    },
+    {
+      "workload": "systems",
+      "concurrency": 4,
+      "phase": "dflash-k7",
+      "speedup": 0.6768130923143959,
+      "baseline": 238.1944955534925,
+      "candidate": 161.21315310782688
+    },
+    {
+      "workload": "systems",
+      "concurrency": 4,
+      "phase": "dflash-k15",
+      "speedup": 0.5445153639652536,
+      "baseline": 238.1944955534925,
+      "candidate": 129.70056244082994
+    },
+    {
+      "workload": "systems",
+      "concurrency": 8,
+      "phase": "dflash-k7",
+      "speedup": 0.7212374315310011,
+      "baseline": 343.0163011959632,
+      "candidate": 247.39619604784076
+    },
+    {
+      "workload": "systems",
+      "concurrency": 8,
+      "phase": "dflash-k15",
+      "speedup": 0.49460825559884886,
+      "baseline": 343.0163011959632,
+      "candidate": 169.65869437650468
+    },
+    {
+      "workload": "systems",
+      "concurrency": 16,
+      "phase": "dflash-k7",
+      "speedup": 0.7007115228436858,
+      "baseline": 477.09357518034784,
+      "candidate": 334.30496560356
+    },
+    {
+      "workload": "systems",
+      "concurrency": 16,
+      "phase": "dflash-k15",
+      "speedup": 0.43311001593476217,
+      "baseline": 477.09357518034784,
+      "candidate": 206.63400594873312
+    }
+  ]
+}

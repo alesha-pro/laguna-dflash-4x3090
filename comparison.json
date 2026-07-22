@@ -1,0 +1,470 @@
+[
+  {
+    "label": "depth-131072x256-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 1.3611992937074986,
+    "aggregate_output_speedup": 1.0228222128475493,
+    "ttft_ratio": 0.9860065447375612,
+    "draft_acceptance_rate": 0.3822937625754527,
+    "accepted_tokens_per_round": 2.676056338028169
+  },
+  {
+    "label": "depth-131072x256-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 1.1459713457635459,
+    "aggregate_output_speedup": 0.937616338565301,
+    "ttft_ratio": 1.0731722873598717,
+    "draft_acceptance_rate": 0.2311111111111111,
+    "accepted_tokens_per_round": 3.466666666666667
+  },
+  {
+    "label": "depth-16384x256-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.8059658745420658,
+    "aggregate_output_speedup": 0.9437042287484886,
+    "ttft_ratio": 1.0054599352429556,
+    "draft_acceptance_rate": 0.18494897959183673,
+    "accepted_tokens_per_round": 1.2946428571428572
+  },
+  {
+    "label": "depth-16384x256-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.8135346132734774,
+    "aggregate_output_speedup": 0.9146027399533422,
+    "ttft_ratio": 1.0527117262454284,
+    "draft_acceptance_rate": 0.14146341463414633,
+    "accepted_tokens_per_round": 2.1219512195121952
+  },
+  {
+    "label": "depth-32768x256-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.8334129546304639,
+    "aggregate_output_speedup": 0.9677982040207399,
+    "ttft_ratio": 1.0086415995577604,
+    "draft_acceptance_rate": 0.1913499344692005,
+    "accepted_tokens_per_round": 1.3394495412844036
+  },
+  {
+    "label": "depth-32768x256-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5197565089757372,
+    "aggregate_output_speedup": 0.8517191591824856,
+    "ttft_ratio": 1.0632426026585422,
+    "draft_acceptance_rate": 0.06929133858267716,
+    "accepted_tokens_per_round": 1.0393700787401574
+  },
+  {
+    "label": "depth-65536x256-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.5526824912822526,
+    "aggregate_output_speedup": 0.9468143530137381,
+    "ttft_ratio": 1.001830753420597,
+    "draft_acceptance_rate": 0.076592082616179,
+    "accepted_tokens_per_round": 0.536144578313253
+  },
+  {
+    "label": "depth-65536x256-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5618744573310305,
+    "aggregate_output_speedup": 0.8937861739491941,
+    "ttft_ratio": 1.0711528671473645,
+    "draft_acceptance_rate": 0.07863247863247863,
+    "accepted_tokens_per_round": 1.1794871794871795
+  },
+  {
+    "label": "generation-512x1024-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 1.2809022350838495,
+    "aggregate_output_speedup": 1.2691938131429403,
+    "ttft_ratio": 1.030467527588831,
+    "draft_acceptance_rate": 0.3748894783377542,
+    "accepted_tokens_per_round": 2.6242263483642794
+  },
+  {
+    "label": "generation-512x1024-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.8152441752302136,
+    "aggregate_output_speedup": 0.8181849460261095,
+    "ttft_ratio": 1.0735861670635733,
+    "draft_acceptance_rate": 0.1442302749935749,
+    "accepted_tokens_per_round": 2.1634541249036237
+  },
+  {
+    "label": "generation-512x64-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.8270575148459187,
+    "aggregate_output_speedup": 0.8702748128606874,
+    "ttft_ratio": 1.0311971684436942,
+    "draft_acceptance_rate": 0.20080862533692723,
+    "accepted_tokens_per_round": 1.4056603773584906
+  },
+  {
+    "label": "generation-512x64-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5246629805265058,
+    "aggregate_output_speedup": 0.6201563919106192,
+    "ttft_ratio": 1.0353146518944154,
+    "draft_acceptance_rate": 0.06989247311827956,
+    "accepted_tokens_per_round": 1.0483870967741935
+  },
+  {
+    "label": "medium-4096x256-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.9440109680263954,
+    "aggregate_output_speedup": 0.9725004541249419,
+    "ttft_ratio": 0.9921337901658269,
+    "draft_acceptance_rate": 0.23946288698246923,
+    "accepted_tokens_per_round": 1.6762402088772845
+  },
+  {
+    "label": "medium-4096x256-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.6020253416877358,
+    "aggregate_output_speedup": 0.7315183872664435,
+    "ttft_ratio": 1.024821889898937,
+    "draft_acceptance_rate": 0.08818181818181818,
+    "accepted_tokens_per_round": 1.3227272727272728
+  },
+  {
+    "label": "medium-4096x256-c16",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.8738525970643304,
+    "aggregate_output_speedup": 0.8836763950978958,
+    "ttft_ratio": 0.9672792497074818,
+    "draft_acceptance_rate": 0.20463092069125788,
+    "accepted_tokens_per_round": 1.432416444838805
+  },
+  {
+    "label": "medium-4096x256-c16",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.6983786241772288,
+    "aggregate_output_speedup": 0.7143286496331358,
+    "ttft_ratio": 1.1375721240641987,
+    "draft_acceptance_rate": 0.09748653500897667,
+    "accepted_tokens_per_round": 1.46229802513465
+  },
+  {
+    "label": "medium-4096x256-c32",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.9151605715931971,
+    "aggregate_output_speedup": 0.8717392117893269,
+    "ttft_ratio": 1.2090933147973304,
+    "draft_acceptance_rate": 0.20129489167330175,
+    "accepted_tokens_per_round": 1.4090642417131123
+  },
+  {
+    "label": "medium-4096x256-c32",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.9673826686501562,
+    "aggregate_output_speedup": 0.7000227572216661,
+    "ttft_ratio": 2.1623618110021234,
+    "draft_acceptance_rate": 0.10091163738222561,
+    "accepted_tokens_per_round": 1.5136745607333844
+  },
+  {
+    "label": "medium-4096x256-c4",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.6035442610560351,
+    "aggregate_output_speedup": 0.7821445803185368,
+    "ttft_ratio": 0.7275330925127251,
+    "draft_acceptance_rate": 0.16382150344414495,
+    "accepted_tokens_per_round": 1.1467505241090146
+  },
+  {
+    "label": "medium-4096x256-c4",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.6061793823014403,
+    "aggregate_output_speedup": 0.7418018486442879,
+    "ttft_ratio": 0.9052604348521177,
+    "draft_acceptance_rate": 0.09109826589595375,
+    "accepted_tokens_per_round": 1.3664739884393065
+  },
+  {
+    "label": "medium-4096x256-c64",
+    "phase": "dflash-k7",
+    "decode_speedup": 1.455843696183398,
+    "aggregate_output_speedup": 0.832133122807114,
+    "ttft_ratio": 2.3022451376850017,
+    "draft_acceptance_rate": 0.21394410645150796,
+    "accepted_tokens_per_round": 1.4976087451605558
+  },
+  {
+    "label": "medium-4096x256-c64",
+    "phase": "dflash-k15",
+    "decode_speedup": 2.3799040977711328,
+    "aggregate_output_speedup": 0.6507053723392374,
+    "ttft_ratio": 3.759914951716672,
+    "draft_acceptance_rate": 0.09825510076354989,
+    "accepted_tokens_per_round": 1.4738265114532483
+  },
+  {
+    "label": "medium-4096x256-c8",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.8335082227572285,
+    "aggregate_output_speedup": 0.8844834887171942,
+    "ttft_ratio": 0.9485010290255615,
+    "draft_acceptance_rate": 0.18647458983593437,
+    "accepted_tokens_per_round": 1.3053221288515406
+  },
+  {
+    "label": "medium-4096x256-c8",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.6730664944842525,
+    "aggregate_output_speedup": 0.7532811764862538,
+    "ttft_ratio": 0.8780009523736657,
+    "draft_acceptance_rate": 0.10913738019169329,
+    "accepted_tokens_per_round": 1.6370607028753994
+  },
+  {
+    "label": "prefix-cold-131072x64",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.6627215973963101,
+    "aggregate_output_speedup": 1.010911098078425,
+    "ttft_ratio": 0.9856057552064145,
+    "draft_acceptance_rate": 0.14285714285714285,
+    "accepted_tokens_per_round": 1.0
+  },
+  {
+    "label": "prefix-cold-131072x64",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.43152192459426236,
+    "aggregate_output_speedup": 0.9255133076938526,
+    "ttft_ratio": 1.0719079654620858,
+    "draft_acceptance_rate": 0.056862745098039215,
+    "accepted_tokens_per_round": 0.8529411764705882
+  },
+  {
+    "label": "prefix-cold-32768x64",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.7615422443556323,
+    "aggregate_output_speedup": 0.9792331754789945,
+    "ttft_ratio": 1.0111298018000336,
+    "draft_acceptance_rate": 0.17733990147783252,
+    "accepted_tokens_per_round": 1.2413793103448276
+  },
+  {
+    "label": "prefix-cold-32768x64",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.6191352388996556,
+    "aggregate_output_speedup": 0.9265862963456734,
+    "ttft_ratio": 1.0607341905257655,
+    "draft_acceptance_rate": 0.09487179487179487,
+    "accepted_tokens_per_round": 1.4230769230769231
+  },
+  {
+    "label": "prefix-warm-131072x64",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.7623378564349101,
+    "aggregate_output_speedup": 0.8940819148097782,
+    "ttft_ratio": 0.9847962024353415,
+    "draft_acceptance_rate": 0.18877551020408162,
+    "accepted_tokens_per_round": 1.3214285714285714
+  },
+  {
+    "label": "prefix-warm-131072x64",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5226350013335999,
+    "aggregate_output_speedup": 0.7023845374401764,
+    "ttft_ratio": 1.0854868442706234,
+    "draft_acceptance_rate": 0.07816091954022988,
+    "accepted_tokens_per_round": 1.1724137931034482
+  },
+  {
+    "label": "prefix-warm-32768x64",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.6791795595584607,
+    "aggregate_output_speedup": 0.7329771298459793,
+    "ttft_ratio": 1.1086834782701331,
+    "draft_acceptance_rate": 0.15625,
+    "accepted_tokens_per_round": 1.09375
+  },
+  {
+    "label": "prefix-warm-32768x64",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5531168849001918,
+    "aggregate_output_speedup": 0.6335194282979011,
+    "ttft_ratio": 1.035916644322332,
+    "draft_acceptance_rate": 0.08735632183908046,
+    "accepted_tokens_per_round": 1.3103448275862069
+  },
+  {
+    "label": "short-512x256-c1",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.8882605301349049,
+    "aggregate_output_speedup": 0.8951895784047117,
+    "ttft_ratio": 1.044526862666321,
+    "draft_acceptance_rate": 0.22210376687988628,
+    "accepted_tokens_per_round": 1.554726368159204
+  },
+  {
+    "label": "short-512x256-c1",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.6320871730424267,
+    "aggregate_output_speedup": 0.6549403202538432,
+    "ttft_ratio": 1.06864945877166,
+    "draft_acceptance_rate": 0.10399670374948496,
+    "accepted_tokens_per_round": 1.5599505562422744
+  },
+  {
+    "label": "short-512x256-c12",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.7911167430007848,
+    "aggregate_output_speedup": 0.8396920045339188,
+    "ttft_ratio": 0.5465713288080527,
+    "draft_acceptance_rate": 0.20474308300395258,
+    "accepted_tokens_per_round": 1.433201581027668
+  },
+  {
+    "label": "short-512x256-c12",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5221473405656615,
+    "aggregate_output_speedup": 0.5633781679053453,
+    "ttft_ratio": 0.6205202303474858,
+    "draft_acceptance_rate": 0.09921017402945113,
+    "accepted_tokens_per_round": 1.488152610441767
+  },
+  {
+    "label": "short-512x256-c16",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.692784248640166,
+    "aggregate_output_speedup": 0.7364611562948183,
+    "ttft_ratio": 0.5657800938548588,
+    "draft_acceptance_rate": 0.21626104987449526,
+    "accepted_tokens_per_round": 1.5138273491214667
+  },
+  {
+    "label": "short-512x256-c16",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.4287210327762156,
+    "aggregate_output_speedup": 0.4673224694719206,
+    "ttft_ratio": 0.6952109349171398,
+    "draft_acceptance_rate": 0.09910045730941254,
+    "accepted_tokens_per_round": 1.486506859641188
+  },
+  {
+    "label": "short-512x256-c2",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.7490356139317842,
+    "aggregate_output_speedup": 0.754104555219668,
+    "ttft_ratio": 0.9583473586954462,
+    "draft_acceptance_rate": 0.19696469811943254,
+    "accepted_tokens_per_round": 1.3787528868360277
+  },
+  {
+    "label": "short-512x256-c2",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5660745132913704,
+    "aggregate_output_speedup": 0.5949988185717536,
+    "ttft_ratio": 1.0069607236568079,
+    "draft_acceptance_rate": 0.11983805668016194,
+    "accepted_tokens_per_round": 1.7975708502024292
+  },
+  {
+    "label": "short-512x256-c24",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.6654369173867307,
+    "aggregate_output_speedup": 0.7177266969014878,
+    "ttft_ratio": 0.5997936622376754,
+    "draft_acceptance_rate": 0.2093487814622453,
+    "accepted_tokens_per_round": 1.4654414702357172
+  },
+  {
+    "label": "short-512x256-c24",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.4054810449799046,
+    "aggregate_output_speedup": 0.4441445135825952,
+    "ttft_ratio": 0.7475633997367482,
+    "draft_acceptance_rate": 0.1004254457050243,
+    "accepted_tokens_per_round": 1.5063816855753647
+  },
+  {
+    "label": "short-512x256-c32",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.6699265847977528,
+    "aggregate_output_speedup": 0.7061665670609542,
+    "ttft_ratio": 0.6602311023895399,
+    "draft_acceptance_rate": 0.2215953803353912,
+    "accepted_tokens_per_round": 1.5511676623477384
+  },
+  {
+    "label": "short-512x256-c32",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.39966048267095644,
+    "aggregate_output_speedup": 0.42597642273868436,
+    "ttft_ratio": 0.8551813457085518,
+    "draft_acceptance_rate": 0.10207133164349541,
+    "accepted_tokens_per_round": 1.531069974652431
+  },
+  {
+    "label": "short-512x256-c4",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.6461536314717584,
+    "aggregate_output_speedup": 0.6840961558762956,
+    "ttft_ratio": 0.6560780354871631,
+    "draft_acceptance_rate": 0.21809582201979505,
+    "accepted_tokens_per_round": 1.5266707541385653
+  },
+  {
+    "label": "short-512x256-c4",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.5458622429480288,
+    "aggregate_output_speedup": 0.5854191386048793,
+    "ttft_ratio": 0.7108417278362515,
+    "draft_acceptance_rate": 0.1017329255861366,
+    "accepted_tokens_per_round": 1.525993883792049
+  },
+  {
+    "label": "short-512x256-c48",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.537775141995505,
+    "aggregate_output_speedup": 0.5692243871496417,
+    "ttft_ratio": 0.8138520128484821,
+    "draft_acceptance_rate": 0.2114311566882823,
+    "accepted_tokens_per_round": 1.4800180968179761
+  },
+  {
+    "label": "short-512x256-c48",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.33158219670928146,
+    "aggregate_output_speedup": 0.34786675067490197,
+    "ttft_ratio": 1.376791673366058,
+    "draft_acceptance_rate": 0.10304775617950564,
+    "accepted_tokens_per_round": 1.5457163426925846
+  },
+  {
+    "label": "short-512x256-c64",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.5256602070779051,
+    "aggregate_output_speedup": 0.5460227529586708,
+    "ttft_ratio": 0.9222248867447743,
+    "draft_acceptance_rate": 0.21304634901391986,
+    "accepted_tokens_per_round": 1.491324443097439
+  },
+  {
+    "label": "short-512x256-c64",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.40885548996015675,
+    "aggregate_output_speedup": 0.3254639551193231,
+    "ttft_ratio": 5.7348016843970955,
+    "draft_acceptance_rate": 0.10179200490120999,
+    "accepted_tokens_per_round": 1.5268800735181498
+  },
+  {
+    "label": "short-512x256-c8",
+    "phase": "dflash-k7",
+    "decode_speedup": 0.7292663377901875,
+    "aggregate_output_speedup": 0.7703146469746281,
+    "ttft_ratio": 0.6029476037221885,
+    "draft_acceptance_rate": 0.20617898633984424,
+    "accepted_tokens_per_round": 1.4432529043789097
+  },
+  {
+    "label": "short-512x256-c8",
+    "phase": "dflash-k15",
+    "decode_speedup": 0.511599757521837,
+    "aggregate_output_speedup": 0.5492925443758474,
+    "ttft_ratio": 0.6604090149208384,
+    "draft_acceptance_rate": 0.1040098704503393,
+    "accepted_tokens_per_round": 1.5601480567550894
+  }
+]

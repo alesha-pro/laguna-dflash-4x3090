@@ -1,0 +1,135 @@
+{
+  "reasoning": {
+    "ok": true,
+    "response": {
+      "id": "chatcmpl-9ff721e89230d92c",
+      "object": "chat.completion",
+      "created": 1784689342,
+      "model": "laguna",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": "Okay, so I need to calculate 17 multiplied by 19. Hmm, let me think. I remember that multiplying two numbers close to 20 can be done using some tricks, but I'm not sure exactly how. Maybe I should just do the standard multiplication. Let me try that.\n\nFirst, I'll write down 17 and 19. Let's see, 17 times 19. If I break it down, maybe I can use the distributive property. Like, 17 times (20 - 1). That might be easier. So, 17 times 20 is 340, right? Because 17 times 2 is 34, so adding a zero makes it 340. Then subtract 17 from that, because it's 17 times (20 - 1). So 340 minus 17. Let me do that subtraction. 340 minus 10 is 330, then minus 7 more is 323. So, 17 times 19 is 323?\n\nWait, let me check that again. Maybe I made a mistake in the subtraction"
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.25.0-tp4-260d5448",
+      "usage": {
+        "prompt_tokens": 60,
+        "total_tokens": 316,
+        "completion_tokens": 256,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "metrics": null
+    }
+  },
+  "no-thinking": {
+    "ok": true,
+    "response": {
+      "id": "chatcmpl-90a919e66baeab4c",
+      "object": "chat.completion",
+      "created": 1784689345,
+      "model": "laguna",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "READY",
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": 24,
+          "token_ids": null,
+          "routed_experts": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.25.0-tp4-260d5448",
+      "usage": {
+        "prompt_tokens": 47,
+        "total_tokens": 49,
+        "completion_tokens": 2,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "metrics": null
+    }
+  },
+  "tool-auto": {
+    "ok": true,
+    "response": {
+      "id": "chatcmpl-a3f40a4323c1550c",
+      "object": "chat.completion",
+      "created": 1784689345,
+      "model": "laguna",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "I'll check the weather in Moscow for you.",
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+              {
+                "id": "chatcmpl-tool-8917e40bc3d6ec7f",
+                "type": "function",
+                "function": {
+                  "name": "get_weather",
+                  "arguments": "{\"city\": \"Moscow\"}"
+                }
+              }
+            ],
+            "reasoning": ""
+          },
+          "logprobs": null,
+          "finish_reason": "tool_calls",
+          "stop_reason": 24,
+          "token_ids": null,
+          "routed_experts": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.25.0-tp4-260d5448",
+      "usage": {
+        "prompt_tokens": 143,
+        "total_tokens": 176,
+        "completion_tokens": 33,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "metrics": null
+    }
+  }
+}

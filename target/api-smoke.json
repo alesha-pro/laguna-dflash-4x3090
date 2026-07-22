@@ -1,0 +1,135 @@
+{
+  "reasoning": {
+    "ok": true,
+    "response": {
+      "id": "chatcmpl-b11dcb052e906c8e",
+      "object": "chat.completion",
+      "created": 1784694163,
+      "model": "laguna",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": "Okay, so I need to calculate 17 multiplied by 19. Hmm, let me think. I remember that multiplying two numbers close to 20 might have a trick or something. Wait, 17 is 3 less than 20, and 19 is 1 less than 20. Maybe I can use the distributive property here. Let me try breaking it down.\n\nAlternatively, maybe I can use the standard multiplication method. Let's see. 17 times 19. If I write it out vertically:\n\n   17\nx 19\n------\n   ?\n\nFirst, multiply 17 by 9. 17 times 9. Let me calculate that. 10 times 9 is 90, and 7 times 9 is 63. So 90 + 63 is 153. Then, I need to multiply 17 by 10 (since the 1 in 19 is in the tens place). 17 times 10 is 170. Now, add those two results together: 153 + 170. Let's see, 153 +"
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.25.0-tp4-c60eb86f",
+      "usage": {
+        "prompt_tokens": 60,
+        "total_tokens": 316,
+        "completion_tokens": 256,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "metrics": null
+    }
+  },
+  "no-thinking": {
+    "ok": true,
+    "response": {
+      "id": "chatcmpl-b69b1087429a586e",
+      "object": "chat.completion",
+      "created": 1784694166,
+      "model": "laguna",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "READY",
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": 24,
+          "token_ids": null,
+          "routed_experts": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.25.0-tp4-c60eb86f",
+      "usage": {
+        "prompt_tokens": 47,
+        "total_tokens": 49,
+        "completion_tokens": 2,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "metrics": null
+    }
+  },
+  "tool-auto": {
+    "ok": true,
+    "response": {
+      "id": "chatcmpl-b13c97edcff05b6a",
+      "object": "chat.completion",
+      "created": 1784694166,
+      "model": "laguna",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "I'll check the weather in Moscow for you.",
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+              {
+                "id": "chatcmpl-tool-acde801560b51424",
+                "type": "function",
+                "function": {
+                  "name": "get_weather",
+                  "arguments": "{\"city\": \"Moscow\"}"
+                }
+              }
+            ],
+            "reasoning": ""
+          },
+          "logprobs": null,
+          "finish_reason": "tool_calls",
+          "stop_reason": 24,
+          "token_ids": null,
+          "routed_experts": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.25.0-tp4-c60eb86f",
+      "usage": {
+        "prompt_tokens": 143,
+        "total_tokens": 176,
+        "completion_tokens": 33,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "metrics": null
+    }
+  }
+}

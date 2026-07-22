@@ -1,0 +1,67 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'sliding_attention', 'full_attention'}
+[transformers] The tokenizer you are loading from '/mnt/nvme2/models/Laguna-S-2.1-INT4' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function BenchmarkServingSubcommand.cmd at 0x7f56afa91580>, trust_remote_code=False, seed=220101, num_prompts=96, dataset_name='random', no_stream=False, dataset_path=None, no_oversample=False, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=False, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=512, random_output_len=256, random_range_ratio='0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-chat', base_url='http://127.0.0.1:8001', host='127.0.0.1', port=8000, endpoint='/v1/chat/completions', header=None, max_concurrency=24, model='laguna', input_len=None, output_len=None, tokenizer='/mnt/nvme2/models/Laguna-S-2.1-INT4', tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=False, append_result=False, metadata=None, result_dir='/home/alexey/benchmarks/laguna-s-2.1-dflash-2026-07-22/dflash-k7', result_filename='short-512x256-c24.json', ignore_eos=True, self_timed=None, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90,99', goodput=None, request_id_prefix='bench-2819edf4-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body=None, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False)
+INFO 07-22 02:26:19 [utils.py:90] Sampling input_len from [511, 511] and output_len from [256, 256]
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 24
+  0%|          | 0/96 [00:00<?, ?it/s]  1%|          | 1/96 [00:16<25:38, 16.19s/it]  2%|▏         | 2/96 [00:18<12:09,  7.77s/it]  3%|▎         | 3/96 [00:20<07:58,  5.15s/it]  4%|▍         | 4/96 [00:20<04:58,  3.24s/it]  5%|▌         | 5/96 [00:20<03:22,  2.23s/it]  6%|▋         | 6/96 [00:20<02:17,  1.52s/it]  7%|▋         | 7/96 [00:21<01:55,  1.30s/it]  8%|▊         | 8/96 [00:23<01:55,  1.31s/it] 11%|█▏        | 11/96 [00:25<01:21,  1.05it/s] 12%|█▎        | 12/96 [00:26<01:27,  1.05s/it] 14%|█▎        | 13/96 [00:26<01:12,  1.14it/s] 15%|█▍        | 14/96 [00:27<01:02,  1.31it/s] 16%|█▌        | 15/96 [00:28<01:10,  1.15it/s] 17%|█▋        | 16/96 [00:29<01:06,  1.20it/s] 18%|█▊        | 17/96 [00:29<01:03,  1.25it/s] 19%|█▉        | 18/96 [00:30<00:48,  1.62it/s] 20%|█▉        | 19/96 [00:30<00:37,  2.08it/s] 21%|██        | 20/96 [00:30<00:35,  2.16it/s] 23%|██▎       | 22/96 [00:32<00:44,  1.66it/s] 25%|██▌       | 24/96 [00:32<00:30,  2.34it/s] 26%|██▌       | 25/96 [00:38<02:01,  1.72s/it] 27%|██▋       | 26/96 [00:39<01:36,  1.38s/it] 28%|██▊       | 27/96 [00:39<01:18,  1.14s/it] 29%|██▉       | 28/96 [00:43<01:58,  1.75s/it] 30%|███       | 29/96 [00:44<01:47,  1.60s/it] 31%|███▏      | 30/96 [00:45<01:41,  1.54s/it] 33%|███▎      | 32/96 [00:46<01:11,  1.11s/it] 35%|███▌      | 34/96 [00:47<00:54,  1.14it/s] 36%|███▋      | 35/96 [00:48<00:51,  1.18it/s] 38%|███▊      | 36/96 [00:49<00:49,  1.21it/s] 39%|███▊      | 37/96 [00:49<00:46,  1.27it/s] 40%|███▉      | 38/96 [00:50<00:38,  1.52it/s] 41%|████      | 39/96 [00:52<01:00,  1.07s/it] 42%|████▏     | 40/96 [00:52<00:47,  1.17it/s] 43%|████▎     | 41/96 [00:53<00:51,  1.07it/s] 44%|████▍     | 42/96 [00:54<00:38,  1.40it/s] 45%|████▍     | 43/96 [00:54<00:35,  1.49it/s] 46%|████▌     | 44/96 [00:55<00:42,  1.22it/s] 48%|████▊     | 46/96 [00:56<00:25,  1.95it/s] 49%|████▉     | 47/96 [00:58<00:44,  1.11it/s] 50%|█████     | 48/96 [00:58<00:40,  1.18it/s] 51%|█████     | 49/96 [00:59<00:31,  1.51it/s] 52%|█████▏    | 50/96 [01:02<01:05,  1.43s/it] 53%|█████▎    | 51/96 [01:03<01:03,  1.42s/it] 54%|█████▍    | 52/96 [01:05<01:04,  1.46s/it] 55%|█████▌    | 53/96 [01:09<01:38,  2.30s/it] 57%|█████▋    | 55/96 [01:10<00:54,  1.32s/it] 58%|█████▊    | 56/96 [01:10<00:46,  1.17s/it] 59%|█████▉    | 57/96 [01:11<00:39,  1.02s/it] 60%|██████    | 58/96 [01:11<00:32,  1.16it/s] 61%|██████▏   | 59/96 [01:12<00:33,  1.11it/s] 62%|██████▎   | 60/96 [01:13<00:30,  1.17it/s] 64%|██████▎   | 61/96 [01:14<00:32,  1.09it/s] 66%|██████▌   | 63/96 [01:14<00:17,  1.86it/s] 67%|██████▋   | 64/96 [01:15<00:19,  1.63it/s] 68%|██████▊   | 65/96 [01:17<00:31,  1.01s/it] 69%|██████▉   | 66/96 [01:18<00:28,  1.07it/s] 70%|██████▉   | 67/96 [01:19<00:28,  1.03it/s] 71%|███████   | 68/96 [01:20<00:26,  1.05it/s] 73%|███████▎  | 70/96 [01:20<00:14,  1.78it/s] 74%|███████▍  | 71/96 [01:20<00:11,  2.16it/s] 75%|███████▌  | 72/96 [01:22<00:20,  1.18it/s] 76%|███████▌  | 73/96 [01:22<00:15,  1.51it/s] 77%|███████▋  | 74/96 [01:23<00:14,  1.52it/s] 78%|███████▊  | 75/96 [01:27<00:35,  1.71s/it] 79%|███████▉  | 76/96 [01:28<00:28,  1.43s/it] 80%|████████  | 77/96 [01:29<00:21,  1.13s/it] 81%|████████▏ | 78/96 [01:29<00:17,  1.00it/s] 82%|████████▏ | 79/96 [01:31<00:20,  1.20s/it] 83%|████████▎ | 80/96 [01:31<00:16,  1.03s/it] 85%|████████▌ | 82/96 [01:32<00:08,  1.71it/s] 86%|████████▋ | 83/96 [01:32<00:06,  1.93it/s] 88%|████████▊ | 84/96 [01:32<00:05,  2.05it/s] 89%|████████▊ | 85/96 [01:33<00:06,  1.77it/s] 91%|█████████ | 87/96 [01:33<00:03,  2.67it/s] 92%|█████████▏| 88/96 [01:34<00:03,  2.59it/s] 95%|█████████▍| 91/96 [01:34<00:01,  4.38it/s] 97%|█████████▋| 93/96 [01:34<00:00,  5.78it/s] 98%|█████████▊| 94/96 [01:34<00:00,  6.28it/s] 99%|█████████▉| 95/96 [01:34<00:00,  5.61it/s]100%|██████████| 96/96 [01:35<00:00,  5.77it/s]100%|██████████| 96/96 [01:35<00:00,  1.01it/s]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     96        
+Failed requests:                         0         
+Maximum request concurrency:             24        
+Benchmark duration (s):                  95.14     
+Total input tokens:                      52231     
+Total generated tokens:                  24576     
+Request throughput (req/s):              1.01      
+Output token throughput (tok/s):         258.32    
+Peak output token throughput (tok/s):    168.00    
+Peak concurrent requests:                28.00     
+Total token throughput (tok/s):          807.31    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          1747.08   
+Median TTFT (ms):                        1006.85   
+P50 TTFT (ms):                           1006.85   
+P90 TTFT (ms):                           4800.69   
+P99 TTFT (ms):                           7332.98   
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          83.30     
+Median TPOT (ms):                        85.85     
+P50 TPOT (ms):                           85.85     
+P90 TPOT (ms):                           106.82    
+P99 TPOT (ms):                           121.61    
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           203.77    
+Median ITL (ms):                         160.55    
+P50 ITL (ms):                            160.55    
+P90 ITL (ms):                            427.02    
+P99 ITL (ms):                            745.52    
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          22989.65  
+Median E2EL (ms):                        23571.56  
+P50 E2EL (ms):                           23571.56  
+P90 E2EL (ms):                           29640.91  
+P99 E2EL (ms):                           32288.01  
+---------------Speculative Decoding---------------
+Acceptance rate (%):                     20.93     
+Acceptance length:                       2.47      
+Drafts:                                  10012     
+Draft tokens:                            70084     
+Accepted tokens:                         14672     
+Per-position acceptance (%):
+  Position 0:                            61.77     
+  Position 1:                            35.11     
+  Position 2:                            19.75     
+  Position 3:                            12.09     
+  Position 4:                            7.79      
+  Position 5:                            5.56      
+  Position 6:                            4.48      
+==================================================
